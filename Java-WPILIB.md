@@ -19,8 +19,8 @@
 
 To use installed Third Party libraries, simply import the appropriate package or class into your Java program.
 
-CANJaguar - Contains Libraries for CAN Jaguar removed from WPILib
-CTRE Toolsuite - Contains TalonSRX Libraries and Lifeboat program for updating roboRIO webdashboard with latest CTRE features
-Kauai Labs - Libraries for NavX-MXP, NavX-Micro, and Sensor Fusion
-Mindsensors Libraries - Contains libraries for SD540C and CANLight.
-WPILib NIVision - Contains C++\Java WPILib wrappers for NIVision that were previously part of WPILib. 
+* CANJaguar - Contains Libraries for CAN Jaguar removed from WPILib
+* CTRE Toolsuite - Contains TalonSRX Libraries and Lifeboat program for updating roboRIO webdashboard with latest CTRE features
+* Kauai Labs - Libraries for NavX-MXP, NavX-Micro, and Sensor Fusion
+* Mindsensors Libraries - Contains libraries for SD540C and CANLight.
+* WPILib NIVision - Contains C++\Java WPILib wrappers for NIVision that were previously part of WPILib. 

@@ -23,4 +23,5 @@ To use installed Third Party libraries, simply import the appropriate package or
 * [CTRE Toolsuite](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) - Contains TalonSRX Libraries and Lifeboat program for updating roboRIO webdashboard with latest CTRE features
 * [Kauai Labs](http://www.pdocs.kauailabs.com/navx-mxp/software/) - Libraries for NavX-MXP, NavX-Micro, and Sensor Fusion
 * [Mindsensors Libraries](http://www.mindsensors.com/blog/how-to/how-to-use-sd540c-and-canlight-with-roborio) - Contains libraries for SD540C and CANLight.
-* [WPILib NIVision](https://github.com/wpilibsuite/nivision/releases) - Contains C++\Java WPILib wrappers for NIVision that were previously part of WPILib. 
+* [WPILib NIVision](https://github.com/wpilibsuite/nivision/releases) - Contains C++\Java WPILib wrappers for NIVision that were previously part of WPILib.
+* [CSCore](https://github.com/wpilibsuite/cscore) - Contains Libraries for vision processing with the OpenCV

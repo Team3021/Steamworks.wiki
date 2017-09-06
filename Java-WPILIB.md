@@ -6,6 +6,8 @@
 
 [http://first.wpi.edu/FRC/roborio/release/docs/java/](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
+[https://docs.oracle.com/javase/8/docs/api/index.html](https://docs.oracle.com/javase/8/docs/api/index.html)
+
 ## WPILIB install Location
 
 ~\USERNAME\wpilib
